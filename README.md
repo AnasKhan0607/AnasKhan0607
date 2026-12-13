@@ -70,6 +70,13 @@ fun_fact: I code better after midnight ☕
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnasKhan0607&theme=react-dark&hide_border=true&area=true" />
 </div>
 
+<!-- Doomscroll Graph: webcam-tracked, see github.com/AnasKhan0607/scroll-count -->
+<div align="center">
+  <a href="https://github.com/AnasKhan0607/scroll-count">
+    <img src="https://raw.githubusercontent.com/AnasKhan0607/scroll-count/stats/scroll-graph.svg" alt="Doomscroll Graph" />
+  </a>
+</div>
+
 ---
 
 ### 🤝 Connect
